@@ -7,7 +7,7 @@
 
 <br>
 
-<a href="https://keunal.id/author/juwandi/">
+<a href="https://juwandi.my.id/">
   <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Website-blue?style=for-the-badge&logo=wordpress&logoColor=white">
 </a>
 <a href="https://www.linkedin.com/in/muhamadjuwandi">
